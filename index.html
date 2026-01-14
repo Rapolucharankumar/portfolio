@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Charan | UI/UX Designer & CS (AI & ML)</title>
+    <meta
+      name="description"
+      content="Charan — UI/UX designer & CS (AI & ML) undergraduate based in Hyderabad, India. I design clean, user-friendly interfaces and build them on the web."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page" id="page-root">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="#hero" class="logo">
+            <span class="logo-mark">C</span>
+            <span class="logo-text">Charan</span>
+          </a>
+          <nav class="nav">
+            <button
+              class="nav-toggle"
+              aria-label="Toggle navigation"
+              id="navToggle"
+            >
+              <span></span><span></span>
+            </button>
+            <ul class="nav-list" id="navList">
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#uiux">UI/UX</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#journey">Journey</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+          <button
+            class="mode-toggle"
+            id="modeToggle"
+            aria-label="Toggle light/dark mode"
+          >
+            <span class="mode-icon mode-icon-sun">☀</span>
+            <span class="mode-icon mode-icon-moon">🌙</span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <!-- Hero -->
+        <section class="section hero" id="hero">
+          <div class="container hero-inner">
+            <div class="hero-content" data-reveal="fade-up">
+              <p class="hero-kicker">Based in Hyderabad, India · CS (AI &amp; ML) Undergraduate</p>
+              <h1>
+                Hi, I’m Charan —<br />
+                <span class="hero-highlight">UI/UX Designer &amp; Frontend Developer</span><br />
+                crafting clean, user-friendly interfaces.
+              </h1>
+              <p class="hero-subtitle">
+                UI/UX Designer | Frontend Developer | AI &amp; ML Undergraduate
+              </p>
+              <div class="hero-cta">
+                <a href="#uiux" class="btn btn-primary">View UI/UX Designs</a>
+                <a href="#projects" class="btn btn-ghost">View Projects</a>
+              </div>
+              <div class="hero-meta">
+                <div class="meta-item">
+                  <span class="meta-label">Focus</span>
+                  <span class="meta-value">Product UI · Auth Flows · App Experience</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-label">Tools</span>
+                  <span class="meta-value">Figma · HTML/CSS/JS · Python</span>
+                </div>
+              </div>
+            </div>
+            <div class="hero-visual" data-reveal="fade-left">
+              <div class="profile-card">
+                <div class="profile-avatar">
+                  <!-- Replace this with a real profile photo if you like -->
+                  <div class="avatar-circle">C</div>
+                </div>
+                <div class="profile-info">
+                  <h2>Charan</h2>
+                  <p>UI/UX Designer · CS (AI &amp; ML)</p>
+                  <p class="profile-location">Hyderabad, India</p>
+                </div>
+                <div class="profile-tags">
+                  <span class="chip">Figma</span>
+                  <span class="chip">Auto Layout</span>
+                  <span class="chip">Prototyping</span>
+                  <span class="chip">Frontend</span>
+                </div>
+                <div class="profile-stats">
+                  <div>
+                    <span class="stat-label">Screens designed</span>
+                    <span class="stat-value">30+ practical UI screens</span>
+                  </div>
+                  <div>
+                    <span class="stat-label">Focus areas</span>
+                    <span class="stat-value">Auth flows · App UI</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-bg-blur hero-bg-1"></div>
+          <div class="hero-bg-blur hero-bg-2"></div>
+        </section>
+
+        <!-- About -->
+        <section class="section" id="about">
+          <div class="container section-inner two-col">
+            <div class="section-header" data-reveal="fade-up">
+              <p class="section-kicker">About</p>
+              <h2>Bringing AI &amp; ML thinking into UI/UX design</h2>
+            </div>
+            <div class="section-body about-body">
+              <div class="about-text" data-reveal="fade-up">
+                <p>
+                  I’m a Computer Science undergraduate specializing in AI &amp; ML and a beginner UI/UX designer who enjoys using clean interfaces and clear flows to solve real problems.
+                </p>
+                <p>
+                  Instead of just learning theory, I practice by designing
+                  <strong>real login/register screens, user flows, and app UIs</strong>.
+                  From wireframes to high-fidelity screens and interactive prototypes, I go through the full process in Figma.
+                </p>
+                <p>
+                  I’m comfortable with <strong>Auto Layout, components, variants and prototyping</strong>,
+                  and I like to break designs down into structures that map cleanly to code — which gives me a strong
+                  <strong>design-to-code understanding</strong>.
+                </p>
+              </div>
+              <div class="about-highlights" data-reveal="fade-left">
+                <div class="pill-card">
+                  <h3>How I design</h3>
+                  <ul>
+                    <li>Start with information architecture and visual hierarchy</li>
+                    <li>Design from user flows, not isolated screens</li>
+                    <li>Prioritize usability first, then visual polish</li>
+                  </ul>
+                </div>
+                <div class="pill-card">
+                  <h3>What I’m working on</h3>
+                  <ul>
+                    <li>Designing complete auth flows (login / register / forgot password)</li>
+                    <li>Turning Figma screens into real responsive web pages</li>
+                    <li>Learning industry-ready UI/UX workflows and handoff</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- UI/UX Designs -->
+        <section class="section section-alt" id="uiux">
+          <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+              <p class="section-kicker">UI/UX Case Studies &amp; Designs</p>
+              <h2>🎨 Core UI/UX work & case studies</h2>
+              <p class="section-description">
+                From auth flows to concept app UIs, these pieces show how I think about problems, user journeys,
+                and design decisions.
+              </p>
+            </div>
+            <div class="grid designs-grid">
+              <!-- Login Page -->
+              <article class="card design-card" data-reveal="fade-up">
+                <div class="design-thumb design-thumb-login">
+                  <span class="badge">UI · Auth screen</span>
+                </div>
+                <div class="card-body">
+                  <h3>Login page design</h3>
+                  <p>
+                    A clean, low-friction login experience for a web app, focused on clear inputs and friendly error messaging.
+                  </p>
+                  <div class="meta-row">
+                    <span class="meta-pill">Figma</span>
+                    <span class="meta-pill">Auto Layout</span>
+                    <span class="meta-pill">Components</span>
+                  </div>
+                  <div class="design-notes">
+                    <p><strong>Problem:</strong> Users often get distracted or make mistakes during login.</p>
+                    <p>
+                      <strong>Solution:</strong>
+                      Group inputs clearly, keep validation lightweight, and highlight the primary action to reduce cognitive load.
+                    </p>
+                  </div>
+                  <button class="link-button" data-open-modal="login">
+                    View design
+                  </button>
+                </div>
+              </article>
+
+              <!-- Register Page -->
+              <article class="card design-card" data-reveal="fade-up">
+                <div class="design-thumb design-thumb-register">
+                  <span class="badge">UI · Sign-up experience</span>
+                </div>
+                <div class="card-body">
+                  <h3>Register page design</h3>
+                  <p>
+                    An optimized sign-up experience that focuses on field grouping, password strength feedback, and readable terms.
+                  </p>
+                  <div class="meta-row">
+                    <span class="meta-pill">Figma</span>
+                    <span class="meta-pill">Variants</span>
+                    <span class="meta-pill">Prototyping</span>
+                  </div>
+                  <div class="design-notes">
+                    <p><strong>Problem:</strong> Long registration forms make users drop off.</p>
+                    <p>
+                      <strong>Solution:</strong>
+                      Use chunked sections, inline validation, and clear helper text to reduce form anxiety.
+                    </p>
+                  </div>
+                  <button class="link-button" data-open-modal="register">
+                    View design
+                  </button>
+                </div>
+              </article>
+
+              <!-- Forgot Password Flow -->
+              <article class="card design-card" data-reveal="fade-up">
+                <div class="design-thumb design-thumb-forgot">
+                  <span class="badge">UX · Flow design</span>
+                </div>
+                <div class="card-body">
+                  <h3>Forgot password flow</h3>
+                  <p>
+                    A complete flow from “Forgot password” to “Set new password”, connected with Figma prototypes.
+                  </p>
+                  <div class="meta-row">
+                    <span class="meta-pill">User Flow</span>
+                    <span class="meta-pill">Prototyping</span>
+                    <span class="meta-pill">Components</span>
+                  </div>
+                  <div class="design-notes">
+                    <p><strong>Problem:</strong> Users often feel lost in the reset password process.</p>
+                    <p>
+                      <strong>Solution:</strong>
+                      Use step-by-step guidance, clear state feedback, and visible progress to reassure users.
+                    </p>
+                  </div>
+                  <button class="link-button" data-open-modal="forgot">
+                    View flow
+                  </button>
+                </div>
+              </article>
+
+              <!-- App Authentication Flow -->
+              <article class="card design-card" data-reveal="fade-up">
+                <div class="design-thumb design-thumb-flow">
+                  <span class="badge">UX · End-to-end flow</span>
+                </div>
+                <div class="card-body">
+                  <h3>App authentication flow (end-to-end)</h3>
+                  <p>
+                    A mobile-first experience from first app open and onboarding to login, sign-up, and password reset.
+                  </p>
+                  <div class="meta-row">
+                    <span class="meta-pill">User Journey</span>
+                    <span class="meta-pill">Figma</span>
+                    <span class="meta-pill">Variants</span>
+                  </div>
+                  <div class="design-notes">
+                    <p><strong>Problem:</strong> First-time app experience is fragmented and lacks a unified logic.</p>
+                    <p>
+                      <strong>Solution:</strong>
+                      Bring all auth-related screens under one IA, with consistent labels and clear navigation.
+                    </p>
+                  </div>
+                  <button class="link-button" data-open-modal="authflow">
+                    View complete flow
+                  </button>
+                </div>
+              </article>
+
+              <!-- Concept App UI -->
+              <article class="card design-card" data-reveal="fade-up">
+                <div class="design-thumb design-thumb-concept">
+                  <span class="badge">Concept · App UI</span>
+                </div>
+                <div class="card-body">
+                  <h3>Video calls / live streaming concept app UI</h3>
+                  <p>
+                    First version UI for a video calls / live streaming concept app, exploring layout, states, and interaction controls.
+                  </p>
+                  <div class="meta-row">
+                    <span class="meta-pill">Concept</span>
+                    <span class="meta-pill">UI Design</span>
+                    <span class="meta-pill">Prototyping</span>
+                  </div>
+                  <div class="design-notes">
+                    <p><strong>Problem:</strong> Video interfaces can easily become crowded with too many controls.</p>
+                    <p>
+                      <strong>Solution:</strong>
+                      Use clear hierarchy, place core actions where thumbs naturally rest, and use color to show state.
+                    </p>
+                  </div>
+                  <button class="link-button" data-open-modal="concept">
+                    View concept UI
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section" id="skills">
+          <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+              <p class="section-kicker">Skills</p>
+              <h2>Bridging design and development</h2>
+              <p class="section-description">
+                I want to grow as a designer–developer hybrid who understands UX and can ship real interfaces.
+              </p>
+            </div>
+            <div class="skills-layout">
+              <div class="skills-column" data-reveal="fade-up">
+                <h3>🎨 UI / UX Skills</h3>
+                <div class="skills-grid">
+                  <div class="skill-card" data-skill-level="intermediate">
+                    <p class="skill-name">UI Design Fundamentals</p>
+                    <p class="skill-note">Layout, spacing, contrast, and readability</p>
+                  </div>
+                  <div class="skill-card" data-skill-level="intermediate">
+                    <p class="skill-name">UX Design Basics</p>
+                    <p class="skill-note">From user tasks to flows to concrete screens</p>
+                  </div>
+                  <div class="skill-card" data-skill-level="intermediate">
+                    <p class="skill-name">Wireframing</p>
+                    <p class="skill-note">Low-fidelity structure to validate ideas quickly</p>
+                  </div>
+                  <div class="skill-card" data-skill-level="intermediate">
+                    <p class="skill-name">User Flows</p>
+                    <p class="skill-note">Auth, onboarding, and task-focused journeys</p>
+                  </div>
+                  <div class="skill-card" data-skill-level="advanced">
+                    <p class="skill-name">Figma</p>
+                    <p class="skill-note">
+                      Auto Layout · Components · Variants · Prototyping
+                    </p>
+                  </div>
+                  <div class="skill-card" data-skill-level="intermediate">
+                    <p class="skill-name">Responsive Design</p>
+                    <p class="skill-note">Designing for both desktop and mobile</p>
+                  </div>
+                  <div class="skill-card" data-skill-level="intermediate">
+                    <p class="skill-name">Design-to-Code</p>
+                    <p class="skill-note">Mapping layouts and components to HTML/CSS</p>
+                  </div>
+                </div>
+              </div>
+              <div class="skills-column" data-reveal="fade-left">
+                <h3>💻 Technical Skills</h3>
+                <div class="skills-grid">
+                  <div class="skill-card" data-skill-level="intermediate">
+                    <p class="skill-name">HTML · CSS · JavaScript</p>
+                    <p class="skill-note">Translating design into precise web interfaces</p>
+                  </div>
+                  <div class="skill-card" data-skill-level="intermediate">
+                    <p class="skill-name">Python · Flask</p>
+                    <p class="skill-note">Building simple APIs and backend logic</p>
+                  </div>
+                  <div class="skill-card" data-skill-level="basic">
+                    <p class="skill-name">SQL · SQLite</p>
+                    <p class="skill-note">Basic data storage and querying</p>
+                  </div>
+                  <div class="skill-card" data-skill-level="basic">
+                    <p class="skill-name">Git &amp; GitHub</p>
+                    <p class="skill-note">Version control and collaboration</p>
+                  </div>
+                  <div class="skill-card" data-skill-level="basic">
+                    <p class="skill-name">AWS Cloud Practitioner</p>
+                    <p class="skill-note">Understanding cloud fundamentals</p>
+                  </div>
+                  <div class="skill-card" data-skill-level="basic">
+                    <p class="skill-name">Power BI &amp; Excel</p>
+                    <p class="skill-note">Basic data analysis and visualization</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section section-alt" id="projects">
+          <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+              <p class="section-kicker">Projects</p>
+              <h2>Projects that bring interfaces to life</h2>
+              <p class="section-description">
+                Each project combines <strong>UI/UX thinking</strong> with
+                <strong>real implementation</strong>, not just one or the other.
+              </p>
+            </div>
+            <div class="grid projects-grid">
+              <!-- Weather App -->
+              <article class="card project-card" data-reveal="fade-up">
+                <div class="project-thumb project-thumb-weather"></div>
+                <div class="card-body">
+                  <h3>Weather Application</h3>
+                  <p>
+                    A small web app that shows real-time weather information, designed so that users can understand the state with one quick glance.
+                  </p>
+                  <div class="meta-row">
+                    <span class="meta-pill">UI + 前端实现</span>
+                    <span class="meta-pill">HTML · CSS · JS</span>
+                    <span class="meta-pill">API 集成</span>
+                  </div>
+                  <p class="project-ux">
+                    <strong>UI/UX contribution:</strong>
+                    Align city search and weather details visually, using icons and color to communicate state.
+                  </p>
+                  <div class="project-actions">
+                    <a href="#" class="btn btn-ghost btn-small">View UI</a>
+                    <a href="#" class="btn btn-outline btn-small">View code</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Gym Management -->
+              <article class="card project-card" data-reveal="fade-up">
+                <div class="project-thumb project-thumb-gym"></div>
+                <div class="card-body">
+                  <h3>Gym Management System</h3>
+                  <p>
+                    A small system with member management and schedule views, combining UI layout with simple backend logic.
+                  </p>
+                  <div class="meta-row">
+                    <span class="meta-pill">UI + Backend</span>
+                    <span class="meta-pill">HTML · CSS · JS</span>
+                    <span class="meta-pill">Python · SQLite</span>
+                  </div>
+                  <p class="project-ux">
+                    <strong>UI/UX contribution:</strong>
+                    Design panels for different roles (trainer / member) so each can quickly find their key actions.
+                  </p>
+                  <div class="project-actions">
+                    <a href="#" class="btn btn-ghost btn-small">View UI</a>
+                    <a href="#" class="btn btn-outline btn-small">View code</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- UI to Code -->
+              <article class="card project-card" data-reveal="fade-up">
+                <div class="project-thumb project-thumb-ui"></div>
+                <div class="card-body">
+                  <h3>From Figma screens to live pages</h3>
+                  <p>
+                    Converting multiple UI screens (like login and register) into real, responsive web pages while practicing component thinking.
+                  </p>
+                  <div class="meta-row">
+                    <span class="meta-pill">Design to Code</span>
+                    <span class="meta-pill">Responsive Layout</span>
+                  </div>
+                  <p class="project-ux">
+                    <strong>UI/UX contribution:</strong>
+                    Keep consistency between design and implementation, while adjusting details for the browser environment.
+                  </p>
+                  <div class="project-actions">
+                    <a href="#" class="btn btn-ghost btn-small">View UI</a>
+                    <a href="#" class="btn btn-outline btn-small">View code</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience & Journey -->
+        <section class="section" id="journey">
+          <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+              <p class="section-kicker">Experience &amp; Learning Journey</p>
+              <h2>Step by step towards industry-ready UI/UX &amp; dev</h2>
+            </div>
+            <div class="timeline" data-reveal="fade-up">
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <p class="timeline-label">Internship · Current</p>
+                  <h3>Full Stack Web Development Intern – CODTECH</h3>
+                  <p class="timeline-detail">
+                    Working across the full stack—from UI to simple backend logic—to understand how a product goes from 0 to 1.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <p class="timeline-label">Training · Foundations</p>
+                  <h3>IT &amp; Employability Training – Anudip Foundation</h3>
+                  <p class="timeline-detail">
+                    Learning IT fundamentals, communication and soft skills to prepare for real project environments.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <p class="timeline-label">Self-learning · Ongoing</p>
+                  <h3>Learning UI/UX with Figma</h3>
+                  <p class="timeline-detail">
+                    Practicing on real app interfaces and personal projects to master Auto Layout, components and prototypes, and turning work into case studies.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section section-alt" id="contact">
+          <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+              <p class="section-kicker">Contact</p>
+              <h2>Let’s talk about design, frontend, or AI &amp; ML</h2>
+              <p class="section-description">
+                I’m open to internships, learning opportunities, and collaborations. If you’re looking for a UI/UX-focused CS student
+                who loves building real things, I’d love to connect.
+              </p>
+            </div>
+            <div class="contact-layout">
+              <div class="contact-info" data-reveal="fade-up">
+                <h3>Contact details</h3>
+                <ul class="contact-list">
+                  <li>
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:youremail@example.com"
+                      >youremail@example.com</a
+                    >
+                  </li>
+                  <li>
+                    <span class="contact-label">LinkedIn</span>
+                    <a href="#" target="_blank" rel="noreferrer"
+                      >linkedin.com/in/your-profile</a
+                    >
+                  </li>
+                  <li>
+                    <span class="contact-label">GitHub</span>
+                    <a href="#" target="_blank" rel="noreferrer"
+                      >github.com/your-username</a
+                    >
+                  </li>
+                </ul>
+                <p class="contact-footer">
+                  “Open to internships, learning opportunities, and collaboration.”<br />
+                  If you have an idea or a project in mind, just say “Hi” and we can start from there.
+                </p>
+              </div>
+              <form
+                class="contact-form"
+                id="contactForm"
+                data-reveal="fade-left"
+              >
+                <div class="form-field">
+                  <label for="name">Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="What should I call you?"
+                    required
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@domain.com"
+                    required
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="topic">What do you want to talk about?</label>
+                  <select id="topic" name="topic">
+                    <option value="internship">Internship</option>
+                    <option value="collaboration">Collaboration</option>
+                    <option value="uiux">UI/UX</option>
+                    <option value="frontend">Frontend development</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Tell me a bit about you and what you have in mind..."
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary form-submit">
+                  Send message
+                </button>
+                <p class="form-status" id="formStatus" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p>© <span id="year"></span> Charan · UI/UX Designer &amp; CS (AI &amp; ML)</p>
+          <p class="footer-note">
+            Designed &amp; coded with a focus on clean interfaces, clear flows, and small delightful details.
+          </p>
+        </div>
+      </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

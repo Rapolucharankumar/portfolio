@@ -1,0 +1,10 @@
+{
+  "name": "charan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio for Charan – UI/UX designer & CS (AI & ML) undergraduate.",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
+
